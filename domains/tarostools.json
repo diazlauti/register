@@ -1,0 +1,10 @@
+{
+  "description": "Taro's Tools",
+  "repo": "https://github.com/diazlauti/TaroTools",
+  "owner": {
+    "username": "diazlauti"
+  },
+  "records": {
+    "CNAME": "tarotools.netlify.app"
+  }
+}
